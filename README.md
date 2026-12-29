@@ -6,6 +6,8 @@ pas. Il marche avec **toutes les classes** : chacun importe son propre personnag
 - [Installer](#installer)
 - [Premier lancement](#premier-lancement-5-minutes)
 - [Les touches](#les-touches) et [comment les changer](#changer-une-touche)
+- [La campagne pas à pas](#la-campagne-pas-à-pas)
+- [Garder un panneau affiché](#garder-un-panneau-affiché)
 - [Suivre un build](#suivre-un-build)
 - [Si quelque chose ne marche pas](#si-quelque-chose-ne-marche-pas)
 
@@ -35,6 +37,8 @@ propose de l'installer.
 5. Vérifie la « Compétence principale ». Tes objets sont jugés d'après elle : si ce n'est pas ton
    sort ou ton attaque principale, change-la dans la liste.
 
+6. En pleine campagne, active aussi [le mini-guide](#la-campagne-pas-à-pas).
+
 Plus tard, copie un nouveau code et clique sur « Mettre à jour mon perso » dans le menu.
 
 ![Page Mon build](images/mon-build.png)
@@ -49,6 +53,8 @@ Plus tard, copie un nouveau code et clique sur « Mettre à jour mon perso » da
 | `Ctrl + Alt + D` sur un objet | Pareil, mais la fenêtre reste ouverte |
 | `F6` | Campagne, arbre, équipement à changer, gemmes et carnet de farm |
 | `Ctrl + F6` | Coche l'étape de campagne en cours |
+| `Ctrl` + clic dans un panneau épinglé | Se sert du panneau sans ouvrir le menu |
+| `Alt` maintenu | Cache les panneaux épinglés un instant |
 | `F7`, coffre ouvert | Valeur de l'onglet affiché |
 | `F5` | Va dans ton repaire (`/hideout`) |
 | `F9` | Retourne au choix du personnage (`/exit`) |
@@ -66,13 +72,43 @@ endroits, et évite celles que tu utilises déjà dans le jeu.
 
 ![Page Raccourcis](images/raccourcis.png)
 
+## La campagne pas à pas
+
+Un petit bandeau reste à gauche de l'écran pendant toute la campagne. Il dit quoi faire dans la
+zone où tu es, où chercher, quoi ramasser ou à qui parler ensuite, et ce qu'il reste à prendre
+avant de changer d'acte. Il change tout seul à chaque zone.
+
+Pour l'activer, une seule fois :
+
+1. `F6` en jeu, onglet « Campagne ».
+2. Clique sur « Suivre ma zone ». L'application lit alors le journal du jeu, sur ton PC seulement.
+3. Change de zone : le bandeau apparaît.
+
+![Le mini-guide en jeu](images/mini-guide.png)
+
+- **Le déplacer** : maintiens `Ctrl` et tire-le. Sans `Ctrl`, tes clics vont au jeu.
+- **Cocher une étape** : les étapes finies se cochent presque toutes seules. Quand le bandeau
+  affiche « Fait ? », appuie sur `Ctrl + F6`.
+- **Le cacher** : il se cache en ville après 45 secondes, et dans les maps. Pour l'enlever, menu,
+  roue dentée, page « Mon build ». Tu peux aussi ne garder qu'un court rappel à l'entrée de
+  chaque zone : décoche « Garder ce rappel affiché jusqu'à la fin de la campagne ».
+- **Tes résistances** : le jeu retire 10 % de Fire, Cold et Lightning à partir de l'acte 2, 20 % à
+  partir de l'acte 3, et jusqu'à 60 % en fin de jeu. Le bandeau te prévient, et les totaux du menu
+  suivent. Un personnage importé avant la version 1.8.0 est à importer une nouvelle fois.
+
+## Garder un panneau affiché
+
+L'épingle en haut d'un panneau (`F6` ou `F7`) le laisse à l'écran pendant que tu joues. Tes clics
+vont alors au jeu. Pour t'en servir, maintiens `Ctrl` et clique dedans : tu peux ensuite changer
+d'onglet, défiler et cliquer normalement, jusqu'à ce que ta souris sorte du panneau. `Alt`
+maintenu le cache un instant.
+
 ## Suivre un build
 
 Page « Mon build », sous « Build à suivre », colle le code Path of Building 2 d'un guide ou d'un
 autre joueur, ou choisis un fichier `.build`. Puis `F6` en jeu :
 
-- **Campagne** : les zones des actes 1 à 6 dans l'ordre, avec les récompenses permanentes. Avec
-  « Suivre ma zone », les étapes finies se cochent presque toutes seules.
+- **Campagne** : les zones des actes 1 à 6 dans l'ordre, avec les récompenses permanentes.
 - **Arbre** : les prochains points à prendre, ceux à retirer, et les points de Weapon Set.
 - **Équipement** : la pièce à changer d'abord, avec une recherche toute prête sur le site de trade.
 - **Gemmes** : celles qui manquent, et le niveau que tu peux déjà atteindre.
@@ -91,6 +127,9 @@ possibles pour ta compétence.
 | Une touche ne répond pas | Vérifie qu'elle n'est pas prise deux fois dans « Raccourcis », et qu'Exiled Exchange 2 est fermé. |
 | Le prix affiché est celui de l'objet d'avant | Page « Prix » : augmente l'attente avant de lire l'objet copié. |
 | Les prix ne correspondent pas | Vérifie la ligue choisie. |
+| Le mini-guide n'apparaît pas | `F6`, « Campagne », « Suivre ma zone », puis change de zone. Il ne s'affiche ni dans les maps, ni quand `F6` est ouvert. |
+| Les résistances du menu sont fausses | Importe ton personnage une nouvelle fois. Pendant la campagne, active « Suivre ma zone » : le malus de ton acte est alors le bon. |
+| Le jeu est moins fluide avec le mini-guide | Page « Mon build » : décoche « Garder ce rappel affiché jusqu'à la fin de la campagne ». |
 | `F7` ne reconnaît pas l'onglet | Il lit les onglets spéciaux (Currency, Essence, Runes…), pas les onglets ordinaires. |
 | « Trop de recherches » | Le site de trade limite les recherches : attends quelques minutes. |
 
