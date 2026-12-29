@@ -1,10 +1,111 @@
-# Lich Overlay : versions
+# Exile Azimuth
 
-Installateurs de Lich Overlay, un overlay pour Path of Exile 2. Tout est dans
-[Releases](../../releases). L'application installée se met à jour toute seule depuis cette page.
+Un overlay pour Path of Exile 2 : prix des objets, valeur du coffre, et un build à suivre pas à
+pas. Il marche avec **toutes les classes** : chacun importe son propre personnage.
 
-L'installateur n'est pas signé : Windows SmartScreen affiche un avertissement au premier
-lancement.
+- [Installer](#installer)
+- [Premier lancement](#premier-lancement-5-minutes)
+- [Les touches](#les-touches) et [comment les changer](#changer-une-touche)
+- [Suivre un build](#suivre-un-build)
+- [Si quelque chose ne marche pas](#si-quelque-chose-ne-marche-pas)
+
+## Installer
+
+Il faut Windows 10 ou 11, en 64 bits.
+
+1. Ouvre [la dernière version](../../releases/latest) et télécharge `Exile-Azimuth-Setup-….exe`.
+   Les autres fichiers servent aux mises à jour : pas besoin d'y toucher.
+2. Lance le fichier. L'installateur n'est pas signé, donc Windows SmartScreen affiche un
+   avertissement : « Informations complémentaires », puis « Exécuter quand même ». Ne le fais que
+   pour un fichier pris sur cette page.
+3. Si tu as Exiled Exchange 2, quitte-le : les deux utilisent les mêmes touches.
+4. Dans les options graphiques du jeu, choisis « Windowed Fullscreen ».
+
+Ensuite, l'application se met à jour toute seule. Quand une nouvelle version est prête, le menu
+propose de l'installer.
+
+## Premier lancement (5 minutes)
+
+1. Lance le jeu et l'application, puis appuie sur `Shift + Espace` : le menu s'ouvre.
+2. Clique sur la roue dentée, page « Général », pour choisir ta langue. La ligue se choisit dans
+   la page « Prix » : prends celle de ton personnage, les prix en dépendent.
+3. Dans [Path of Building 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2),
+   ouvre ton personnage, puis « Import/Export Build », « Generate » et « Copy ».
+4. Page « Mon build » : colle ce code sous « Mon personnage ».
+5. Vérifie la « Compétence principale ». Tes objets sont jugés d'après elle : si ce n'est pas ton
+   sort ou ton attaque principale, change-la dans la liste.
+
+Plus tard, copie un nouveau code et clique sur « Mettre à jour mon perso » dans le menu.
+
+![Page Mon build](images/mon-build.png)
+
+## Les touches
+
+| Touche | Ce qu'elle fait |
+| --- | --- |
+| `Shift + Espace` | Ouvre et ferme le menu |
+| `Échap` | Ferme tous les menus |
+| `Ctrl + D` sur un objet | Son prix, et s'il est mieux que ce que tu portes |
+| `Ctrl + Alt + D` sur un objet | Pareil, mais la fenêtre reste ouverte |
+| `F6` | Campagne, arbre, équipement à changer, gemmes et carnet de farm |
+| `Ctrl + F6` | Coche l'étape de campagne en cours |
+| `F7`, coffre ouvert | Valeur de l'onglet affiché |
+| `F5` | Va dans ton repaire (`/hideout`) |
+| `F9` | Retourne au choix du personnage (`/exit`) |
+
+![Le menu](images/menu.png)
+
+### Changer une touche
+
+1. `Shift + Espace`, puis la roue dentée, puis « Raccourcis ».
+2. Clique sur une case et appuie sur la nouvelle touche. `Retour arrière` l'efface.
+3. Ferme la fenêtre : le changement est gardé.
+
+`F5` et `F9` se changent dans la page « Commandes de chat ». Ne mets jamais la même touche à deux
+endroits, et évite celles que tu utilises déjà dans le jeu.
+
+![Page Raccourcis](images/raccourcis.png)
+
+## Suivre un build
+
+Page « Mon build », sous « Build à suivre », colle le code Path of Building 2 d'un guide ou d'un
+autre joueur, ou choisis un fichier `.build`. Puis `F6` en jeu :
+
+- **Campagne** : les zones des actes 1 à 6 dans l'ordre, avec les récompenses permanentes. Avec
+  « Suivre ma zone », les étapes finies se cochent presque toutes seules.
+- **Arbre** : les prochains points à prendre, ceux à retirer, et les points de Weapon Set.
+- **Équipement** : la pièce à changer d'abord, avec une recherche toute prête sur le site de trade.
+- **Gemmes** : celles qui manquent, et le niveau que tu peux déjà atteindre.
+- **Maps** : un carnet de farm, avec tes gains si tu lis ton coffre avec `F7` avant et après.
+
+Sans build à suivre, l'onglet Équipement marche aussi : il compare tes pièces aux meilleurs mods
+possibles pour ta compétence.
+
+![Onglet Équipement d'un Deadeye](images/equipement.png)
+
+## Si quelque chose ne marche pas
+
+| Problème | À essayer |
+| --- | --- |
+| Rien ne s'affiche en jeu | Mets le jeu en « Windowed Fullscreen ». Si le jeu est lancé en administrateur, lance aussi l'application en administrateur, ou mieux, aucun des deux. |
+| Une touche ne répond pas | Vérifie qu'elle n'est pas prise deux fois dans « Raccourcis », et qu'Exiled Exchange 2 est fermé. |
+| Le prix affiché est celui de l'objet d'avant | Page « Prix » : augmente l'attente avant de lire l'objet copié. |
+| Les prix ne correspondent pas | Vérifie la ligue choisie. |
+| `F7` ne reconnaît pas l'onglet | Il lit les onglets spéciaux (Currency, Essence, Runes…), pas les onglets ordinaires. |
+| « Trop de recherches » | Le site de trade limite les recherches : attends quelques minutes. |
+
+## Tes données
+
+L'application n'a pas de compte et ne demande pas ton mot de passe. Tes réglages et ton build
+restent sur ton PC, dans `%APPDATA%\lich-overlay`. Elle appelle le site de trade officiel, le
+serveur d'Exiled Exchange 2 et poe.ninja pour les prix, le site des images du jeu, et cette page
+pour les mises à jour. Un lien de build collé est lu sur son site. Le journal du jeu n'est lu que
+si tu l'actives, et seulement sur ton PC.
+
+L'application ne joue pas à ta place et n'écrit rien dans le jeu, à part les commandes de chat que
+tu envoies d'une touche et le chemin du build à suivre, dans le Build Planner officiel.
+
+## Licence
 
 Basé sur [Exiled Exchange 2](https://github.com/Kvan7/Exiled-Exchange-2) de Kvan7, issu
 d'[Awakened PoE Trade](https://github.com/SnosMe/awakened-poe-trade) de SnosMe (Alexander
