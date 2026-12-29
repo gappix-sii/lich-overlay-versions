@@ -54,6 +54,7 @@ Plus tard, copie un nouveau code et clique sur « Mettre à jour mon perso » da
 | `F6` | Campagne, arbre, équipement à changer, gemmes et carnet de farm |
 | `Ctrl + F6` | Coche l'étape de campagne en cours |
 | `Ctrl` + clic dans un panneau épinglé | Se sert du panneau sans ouvrir le menu |
+| `Ctrl` + molette sur un panneau | Agrandit ou réduit ce panneau seulement |
 | `Alt` maintenu | Cache les panneaux épinglés un instant |
 | `F7`, coffre ouvert | Valeur de l'onglet affiché |
 | `F5` | Va dans ton repaire (`/hideout`) |
@@ -76,7 +77,8 @@ endroits, et évite celles que tu utilises déjà dans le jeu.
 
 Un petit bandeau reste à gauche de l'écran pendant toute la campagne. Il dit quoi faire dans la
 zone où tu es, où chercher, quoi ramasser ou à qui parler ensuite, et ce qu'il reste à prendre
-avant de changer d'acte. Il change tout seul à chaque zone.
+avant de changer d'acte. Sous « En option », il donne les coffres et les monstres rares qui valent
+le détour, avec ce qu'ils rapportent. Il change tout seul à chaque zone.
 
 Pour l'activer, une seule fois :
 
@@ -86,7 +88,10 @@ Pour l'activer, une seule fois :
 
 ![Le mini-guide en jeu](images/mini-guide.png)
 
-- **Le déplacer** : maintiens `Ctrl` et tire-le. Sans `Ctrl`, tes clics vont au jeu.
+- **Le déplacer** : maintiens `Ctrl` et tire-le. Sans `Ctrl`, tes clics vont au jeu. Si le menu
+  est ouvert, pas besoin de `Ctrl`.
+- **Changer sa taille** : maintiens `Ctrl` et tourne la molette dessus, ou clique sur les loupes
+  qui apparaissent en haut.
 - **Cocher une étape** : les étapes finies se cochent presque toutes seules. Quand le bandeau
   affiche « Fait ? », appuie sur `Ctrl + F6`.
 - **Le cacher** : il se cache en ville après 45 secondes, et dans les maps. Pour l'enlever, menu,
@@ -96,12 +101,28 @@ Pour l'activer, une seule fois :
   partir de l'acte 3, et jusqu'à 60 % en fin de jeu. Le bandeau te prévient, et les totaux du menu
   suivent. Un personnage importé avant la version 1.8.0 est à importer une nouvelle fois.
 
+## À chaque niveau
+
+Avec un [build à suivre](#suivre-un-build), une petite fenêtre montre ton prochain point d'arbre et
+la gemme à monter, pendant 25 secondes. Maintiens `Ctrl` pour la tirer ailleurs, changer sa taille ou
+la fermer avec sa croix. Elle garde sa place, et reste ouverte tant que tu t'en sers. Pour ne plus
+la voir : menu, roue dentée, page « Mon build ».
+
 ## Garder un panneau affiché
 
 L'épingle en haut d'un panneau (`F6` ou `F7`) le laisse à l'écran pendant que tu joues. Tes clics
 vont alors au jeu. Pour t'en servir, maintiens `Ctrl` et clique dedans : tu peux ensuite changer
 d'onglet, défiler et cliquer normalement, jusqu'à ce que ta souris sorte du panneau. `Alt`
 maintenu le cache un instant.
+
+Pendant la campagne, le mini-guide prend bien moins de place que `F6` épinglé, et dit l'essentiel.
+Il n'apparaît que si `F6` est fermé.
+
+## Changer la taille
+
+- **Un seul panneau** : `Ctrl` + molette dessus, ou les deux loupes en haut. Sa taille est gardée.
+- **Tous les panneaux** : menu, roue dentée, page « Général », « Taille de l'interface ». 16 est la
+  taille normale, 12 donne des panneaux un quart plus petits.
 
 ## Suivre un build
 
@@ -129,6 +150,8 @@ possibles pour ta compétence.
 | Les prix ne correspondent pas | Vérifie la ligue choisie. |
 | Le mini-guide n'apparaît pas | `F6`, « Campagne », « Suivre ma zone », puis change de zone. Il ne s'affiche ni dans les maps, ni quand `F6` est ouvert. |
 | Les résistances du menu sont fausses | Importe ton personnage une nouvelle fois. Pendant la campagne, active « Suivre ma zone » : le malus de ton acte est alors le bon. |
+| Un panneau est trop grand ou trop petit | `Ctrl` + molette dessus. |
+| « Exile Azimuth ne peut pas être fermé », ou « Extraction : erreur d'écriture du fichier » pendant l'installation | Il n'y a sans doute plus assez de place sur le disque `C:` : libère 2 Go, redémarre le PC, puis relance l'installateur. Tes réglages sont gardés. Si ça continue, regarde si ton antivirus a bloqué un fichier. |
 | Le jeu est moins fluide avec le mini-guide | Page « Mon build » : décoche « Garder ce rappel affiché jusqu'à la fin de la campagne ». |
 | `F7` ne reconnaît pas l'onglet | Il lit les onglets spéciaux (Currency, Essence, Runes…), pas les onglets ordinaires. |
 | « Trop de recherches » | Le site de trade limite les recherches : attends quelques minutes. |
